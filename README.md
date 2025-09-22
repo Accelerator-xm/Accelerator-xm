@@ -1,3 +1,7 @@
+<!--
+**Accelerator-xm/Accelerator-xm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
+
 <div align="center">
 
 ## 👋 Hello World! I'm SunHan
@@ -53,14 +57,12 @@
 
 ## 📊 GitHub Statistics
 
+<!-- GitHub基本统计信息 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Accelerator-xm&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Accelerator-xm&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
+<!-- 最常用编程语言统计 -->
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Accelerator-xm&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </div>
@@ -69,26 +71,9 @@
 
 ## 🏆 GitHub Trophies
 
+<!-- GitHub成就徽章展示 -->
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Accelerator-xm&theme=radical&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Accelerator-xm&theme=react-dark&bg_color=20232a&hide_border=true" alt="Activity Graph" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Accelerator-xm&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</div>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
 </div>
 
 ---
@@ -97,17 +82,3 @@
   <h3>⭐️ From <a href="https://github.com/Accelerator-xm">Accelerator-xm</a></h3>
 </div>
 
-<!--
-**Accelerator-xm/Accelerator-xm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
